@@ -1,0 +1,20 @@
+[tool.poetry]
+name = "ag2-ollama-agents"
+version = "0.1.0"
+description = "Multi-agent AI system using AG2 and Ollama"
+authors = ["Your Name <you@example.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = ">=3.11,<3.14"
+ag2 = {extras = ["openai"], version = "^0.9.10"}
+python-dotenv = "^1.0.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.4.0"
+black = "^23.0.0"
+ruff = "^0.1.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
